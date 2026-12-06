@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chandika G Madalagama — Trainee Software Engineer and aspiring software developer.">
+  <meta name="theme-color" content="#050505">
+  <title>Chandika G Madalagama | Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#050505",
+            panel: "#101010",
+            accent: "#ed1c24",
+            muted: "#a3a3a3"
+          },
+          fontFamily: {
+            sans: ["Inter", "Arial", "sans-serif"]
+          },
+          boxShadow: {
+            redglow: "0 0 35px rgba(237, 28, 36, .22)"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-ink text-white font-sans antialiased">
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black/85 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="text-3xl font-extrabold tracking-tight" aria-label="Chandika home">C<span
+          class="text-accent">G</span></a>
+
+      <button id="menuButton" class="rounded-lg border border-white/15 p-2 text-2xl md:hidden"
+        aria-label="Open navigation" aria-expanded="false">
+        <span id="menuIcon">☰</span>
+      </button>
+
+      <div id="navMenu"
+        class="nav-menu absolute left-0 right-0 top-full hidden border-b border-white/10 bg-black px-6 py-5 md:static md:flex md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero relative flex min-h-screen items-center overflow-hidden pt-24">
+      <div class="hero-lines" aria-hidden="true"></div>
+      <div class="mx-auto grid w-full max-w-7xl items-center gap-8 px-5 pb-16 pt-10 lg:grid-cols-2 lg:px-8">
+        <div class="relative z-10 order-2 text-center lg:order-1 lg:text-left reveal">
+          <p class="mb-3 text-xl font-bold text-accent md:text-2xl">Hello, I'm</p>
+          <h1 class="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl xl:text-6xl">
+            Chandika G <span class="text-accent">Madalagama</span>
+          </h1>
+          <h2 class="mt-4 text-2xl font-bold text-accent sm:text-3xl">Trainee Software Engineer</h2>
+          <p class="mx-auto mt-6 max-w-2xl text-base leading-8 text-neutral-300 sm:text-lg lg:mx-0">
+            I'm a passionate student interested in software development and web technologies.
+            I enjoy learning new technologies, solving problems, and building useful projects.
+          </p>
+
+          <div class="mt-8 flex flex-wrap justify-center gap-4 lg:justify-start">
+            <a href="#projects" class="btn-primary">⌘ &nbsp; View My Projects</a>
+            <a href="#contact" class="btn-outline">✉ &nbsp; Contact Me</a>
+          </div>
+
+          <div class="mt-8 flex justify-center gap-4 lg:justify-start">
+            <a class="social-link" href="https://github.com/chandikagihan2" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub">GH</a>
+            <a class="social-link" href="https://www.linkedin.com/in/chandika-g-madalagama-169830414/" target="_blank"
+              rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a class="social-link" href="mailto:chandikagihan2@gmail.com" aria-label="Email">@</a>
+          </div>
+        </div>
+
+        <div
+          class="relative order-1 mx-auto flex w-full max-w-xl items-end justify-center lg:order-2 lg:max-w-none reveal">
+          <div class="portrait-glow"></div>
+          <img src="assets/hero-portrait.jpg" alt="Chandika wearing a yellow jacket"
+            class="hero-portrait relative z-10">
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section-wrap">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2 lg:px-8">
+        <div class="reveal">
+          <p class="section-kicker">GET TO KNOW ME</p>
+          <h2 class="section-title">About <span>Me</span></h2>
+          <p class="mt-6 leading-8 text-neutral-300">
+            I am a student at the Institute of Computer Engineering Technology (iCET),
+            with a strong interest in Java programming and web development. I enjoy
+            learning Object-Oriented Programming, building projects, and improving
+            my technical skills.
+          </p>
+          <p class="mt-4 leading-8 text-neutral-300">
+            My goal is to become a skilled software developer, create useful applications,
+            and contribute to meaningful software projects.
+          </p>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2 reveal">
+          <div class="info-card"><span class="info-icon">⌂</span>
+            <div>
+              <h3>Education</h3>
+              <p>Student at iCET</p>
+            </div>
+          </div>
+          <div class="info-card"><span class="info-icon">◎</span>
+            <div>
+              <h3>Location</h3>
+              <p>Sri Lanka</p>
+            </div>
+          </div>
+          <div class="info-card"><span class="info-icon">⌘</span>
+            <div>
+              <h3>Main Interest</h3>
+              <p>Software Development</p>
+            </div>
+          </div>
+          <div class="info-card"><span class="info-icon">↗</span>
+            <div>
+              <h3>Current Focus</h3>
+              <p>Java & Web Technologies</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section-wrap section-alt">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="reveal">
+          <p class="section-kicker">WHAT I WORK WITH</p>
+          <h2 class="section-title">My <span>Skills</span></h2>
+          <p class="mt-3 text-neutral-400">Technologies and tools I am learning and working with.</p>
+        </div>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="skill-card reveal"><span>☕</span>
+            <h3>Java</h3>
+            <p>Programming & OOP</p>
+          </div>
+          <div class="skill-card reveal"><span>🌐</span>
+            <h3>HTML</h3>
+            <p>Web page structure</p>
+          </div>
+          <div class="skill-card reveal"><span>🎨</span>
+            <h3>CSS</h3>
+            <p>Web styling</p>
+          </div>
+          <div class="skill-card reveal"><span>⚡</span>
+            <h3>JavaScript</h3>
+            <p>Interactive web pages</p>
+          </div>
+          <div class="skill-card reveal"><span>🅱</span>
+            <h3>Bootstrap</h3>
+            <p>Responsive UI</p>
+          </div>
+          <div class="skill-card reveal"><span>🌊</span>
+            <h3>Tailwind CSS</h3>
+            <p>Utility-first styling</p>
+          </div>
+          <div class="skill-card reveal"><span>🗄</span>
+            <h3>MySQL</h3>
+            <p>Database basics</p>
+          </div>
+          <div class="skill-card reveal"><span>⌘</span>
+            <h3>Git & GitHub</h3>
+            <p>Version control</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-wrap">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 reveal">
+          <div>
+            <p class="section-kicker">MY RECENT WORK</p>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <p class="mt-3 text-neutral-400">A selection of projects I have built while learning and practising.</p>
+          </div>
+          <a href="https://github.com/chandikagihan2" target="_blank" rel="noopener noreferrer"
+            class="text-sm font-semibold text-accent hover:text-white">More on GitHub ↗</a>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <article class="project-card reveal">
+            <div class="project-art bus-art"><span>🚌</span><small>BUS BOOKING</small></div>
+            <div class="p-6">
+              <p class="project-type">WEB APPLICATION</p>
+              <h3>BUSES_C.COM</h3>
+              <p class="project-desc">A bus booking interface with schedules, seat selection and booking features.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a
+                href="https://chandikagihan2.github.io/BusBookingSystem/" target="_blank" rel="noopener noreferrer"
+                class="project-link">Live Project ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art weather-art"><span>🌤️</span><small>WEATHER FORECAST</small></div>
+            <div class="p-6">
+              <p class="project-type">WEB APPLICATION</p>
+              <h3>WeatherC</h3>
+              <p class="project-desc">A weather application showing current conditions and forecast information.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>API</span></div><a
+                href="https://chandikagihan2.github.io/WeatherC/" target="_blank" rel="noopener noreferrer"
+                class="project-link">Live Project ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art chatbot-art"><span>🤖</span><small>AI CHAT APPLICATION</small></div>
+            <div class="p-6">
+              <p class="project-type">AI / WEB</p>
+              <h3>ChatBOT Ai</h3>
+              <p class="project-desc">A ChatGPT-inspired chatbot interface created to explore AI integration.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a
+                href="https://chandikagihan2.github.io/ChatBOT_Ai/" target="_blank" rel="noopener noreferrer"
+                class="project-link">Live Project ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art todo-art"><span>✓</span><small>TASK MANAGER</small></div>
+            <div class="p-6">
+              <p class="project-type">WEB APPLICATION</p>
+              <h3>To-Do List App</h3>
+              <p class="project-desc">A simple task manager with add, edit, complete and delete functions.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a
+                href="https://chandikagihan2.github.io/ToDoListApp/" target="_blank" rel="noopener noreferrer"
+                class="project-link">Live Project ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art grill-art"><span>🍔</span><small>BURGER SHOP</small></div>
+            <div class="p-6">
+              <p class="project-type">BUSINESS WEBSITE</p>
+              <h3>GrillMart</h3>
+              <p class="project-desc">A burger shop website concept with a food-focused visual interface.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div><a
+                href="https://chandikagihan2.github.io/GrillMart_BurgerShop/" target="_blank" rel="noopener noreferrer"
+                class="project-link">Live Project ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art java-art"><span>☕</span><small>JAVA DESKTOP APP</small></div>
+            <div class="p-6">
+              <p class="project-type">DESKTOP APPLICATION</p>
+              <h3>Student Management System</h3>
+              <p class="project-desc">A Java Swing application for managing student information.</p>
+              <div class="project-tags"><span>Java</span><span>Swing</span><span>OOP</span></div><a
+                href="https://github.com/chandikagihan2/Student-Management-System-using-Java-Swing" target="_blank"
+                rel="noopener noreferrer" class="project-link">GitHub Repository ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-wrap section-alt">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="reveal">
+          <p class="section-kicker">LET'S TALK</p>
+          <h2 class="section-title">Contact <span>Me</span></h2>
+          <p class="mt-3 max-w-2xl text-neutral-400">Feel free to contact me about projects, collaboration, or learning
+            opportunities.</p>
+        </div>
+
+        <div class="mt-10 grid gap-10 lg:grid-cols-2">
+          <div class="space-y-6 reveal">
+            <a class="contact-item" href="mailto:chandikagihan2@gmail.com"><span>✉</span>
+              <div><small>Email</small><strong>chandikagihan2@gmail.com</strong></div>
+            </a>
+            <a class="contact-item" href="https://github.com/chandikagihan2" target="_blank"
+              rel="noopener noreferrer"><span>GH</span>
+              <div><small>GitHub</small><strong>github.com/chandikagihan2</strong></div>
+            </a>
+            <a class="contact-item" href="https://www.linkedin.com/in/chandika-g-madalagama-169830414/" target="_blank"
+              rel="noopener noreferrer"><span>in</span>
+              <div><small>LinkedIn</small><strong>Chandika G Madalagama</strong></div>
+            </a>
+          </div>
+
+          <form id="contactForm" class="contact-form reveal">
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label><span>Your Name</span><input id="name" name="name" type="text" placeholder="Enter your name"
+                  required></label>
+              <label><span>Your Email</span><input id="email" name="email" type="email" placeholder="Enter your email"
+                  required></label>
+            </div>
+            <label class="mt-4 block"><span>Subject</span><input id="subject" name="subject" type="text"
+                placeholder="What is this about?" required></label>
+            <label class="mt-4 block"><span>Message</span><textarea id="message" name="message" rows="5"
+                placeholder="Write your message..." required></textarea></label>
+            <button class="btn-primary mt-5 w-full sm:w-auto" type="submit">Send Message ↗</button>
+            <p id="formNotice" class="mt-3 text-sm text-neutral-400" aria-live="polite">This form opens your email
+              application to send the message.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-black">
+    <div
+      class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-7 text-center text-sm text-neutral-400 md:flex-row lg:px-8">
+      <p>© <span id="year"></span> Chandika G Madalagama. All rights reserved.</p>
+      <p class="tracking-widest">DREAM <span class="text-accent">•</span> CODE <span class="text-accent">•</span>
+        INNOVATE</p>
+      <a href="#home" class="hover:text-accent">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
